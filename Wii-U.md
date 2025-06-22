@@ -19,20 +19,26 @@ Now that you have modded your console with Tiramisu you will have to dump your c
 Again, if you already have dumped your game using the Dumpling method (if that doesn't ring any bell in your mind you might want to take a look at the following instructions, the game needs to be in a specific format) you can skip to the next section.
 
 First, make sure to disable auto power off and similar power saving features in your console's settings, the dumping process will take about 1 to 2 hours. Also make sure to insert your game disc if necessary and to install the necessary updates and DLCs. When launching BotW it should say `ver. 1.5.0` and `DLC ver. 3.0` at the bottom right of the title screen.  
-// insert screenshot of the title screen highlighting those numbers. Can be taken in Cemu, Nebroc's duty probably
+
+<img width="960" alt="Capture d'écran 2025-06-22 214719" src="https://github.com/user-attachments/assets/a319fe53-0183-4f47-a918-45e3eeeacaf9" />
 
 Once this is done turn on your Wii U, head to the internet browser and type in this adress (you might want to bookmark it for future usage): https://dumplingapp.com/  
 Click the `Launch Dumpling` button and wait a few seconds. If everything went right you should be on Dumpling's main menu. If it's not the case after a minute or two, power off your console by holding the power button and try again.  
-// insert screenshot of dumpling's main menu, probably from the internet: https://www.youtube.com/watch?v=HHfzU-f2O4k
+
+![vlcsnap-2025-06-22-21h51m38s441](https://github.com/user-attachments/assets/7dcf906d-cb6f-4c37-98bd-47648dbc2035)
 
 Now that you're here you want to select `Dump a game disc` or `Dump digital games` according to how you have the game and then BotW (or any other game you'd like to dump).  
-After a few seconds you will be asked if you want to dump the update and DLC files, press A to select `YES`.  
-// insert screenshot
+After a few seconds you will be asked if you want to dump the update and DLC files, press A to select `YES`. 
+
+![vlcsnap-2025-06-22-21h54m32s115](https://github.com/user-attachments/assets/86701335-3334-42c1-b4a3-bc3f0515b916)
 
 Finally, you will be offered to change a few options, note that the default ones are what you want most of the time.  
 Make sure that the `Dump Destination` is set to `SD - Unnamed / your sd card name` and to do the `initial scan for required empty space`. You can get the save from the account you want, and I suggest to leave `Merge Saves To Default Cemu User` to `Yes`.  
 Once you're good with these settings use the D-pad to move the cursor to `[Confirm]` and press A. Now all you have to do is wait for a while for the dump to complete.  
-// insert screenshots
+
+![vlcsnap-2025-06-22-21h54m44s586](https://github.com/user-attachments/assets/920aa4f2-a985-4a51-885d-942cff0a9e3a)
+![vlcsnap-2025-06-22-21h54m59s558](https://github.com/user-attachments/assets/84ca91c6-7b8d-4e0d-b604-7bbccf27c982)
+![vlcsnap-2025-06-22-21h56m03s380](https://github.com/user-attachments/assets/602d1ec2-c5ac-4a8b-a3c2-a74d243b5538)
 
 Once the dump is complete, press `[OK]` and exit Dumpling. You can now safely power off the console, take the SD card out and put it in your PC. You should now have a folder name `Dumpling` at the root of your SD card, containing 3 sub-folders: `Games`, `Updates` and `DLCs`. Make sure that they all contain a non-empty folder called `Breath of the Wild`. If this is the case, congratulations you have successfully dumped your game! You can now copy the `Dumpling` folder somewhere on your PC that you will remember (e.g `C:/Games/WiiU`).
 
@@ -44,10 +50,13 @@ Once the dump is complete, press `[OK]` and exit Dumpling. You can now safely po
      ├─ 📂 Dumpling/
      │  ├─ 📂 Games/
      │  │  ├─ 📂 Breath of the Wild/
+     │  │  │  ├─ 📜 ...
      │  ├─ 📂 Updates/
      │  │  ├─ 📂 Breath of the Wild/
+     │  │  │  ├─ 📜 ...
      │  ├─ 📂 DLCs/
      │  │  ├─ 📂 Breath of the Wild/
+     │  │  │  ├─ 📜 ...
 
 
 </details>
@@ -130,14 +139,18 @@ Now, copy the `BreathOfTheWild_UKMM` folder (you can find it at your `Output Dir
      │  ├─ 📂 00050000101C9500 or 00050000101C9400 or 00050000101C9300/
      │  │  ├─ 📂 BreathOfTheWild_UKMM/
      │  │  │  ├─ 📂 aoc/
+     │  │  │  │  ├─ 📜 ...
      │  │  │  ├─ 📂 content/
+     │  │  │  │  ├─ 📜 ...
 
 </details>
 
 You can now eject your SD card and put it back in your console. Boot the console and head to the `Homebrew Launcher`, you should see a new homebrew called `Wii U Plugin Loader`, launch it.
-// Screenshot of the Wii U Plugin Loader in the Homebrew Launcher, I need someone with a Wii U on that one
+// screenshot of the Wii U Plugin Loader in the Homebrew Launcher, I need someone with a Wii U on that one
 
-Once you have launched it, you should see a row named `Sdcafiine`, press A on the toggle next to it to enable it and make sure to press + to apply the changes. Note that you will have to re-enable sdcafiine everything you turn off the console.  
+Once you have launched it, you should see a row named `Sdcafiine`, press A on the toggle next to it to enable it and make sure to press + to apply the changes. Note that you will have to re-enable sdcafiine everytime you turn off the console.
+// screenshot of the Wii U Plugin Loader, same as above
+  
 Now you can launch BotW, if prompted select the `BreathOfTheWild_UKMM` mod. You will see a black screen and eventually lines of pixels changing colors, this is normal, just wait a few seconds and the game will launch, with mods :D 
 
 To confirm that the mod works simply look at the game logo, it should say `Second Wind`, and if you have enabled the `Shrine Overhaul` all shrines will have a unique brand-new layout. Have fun!
