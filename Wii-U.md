@@ -70,7 +70,7 @@ If you follow this guide you should avoid those common mistakes but I will still
 
 ## Setting up UKMM:
 
-You may have heard about BCML, the previous mod manager for BotW, UKMM is it successor by the same dev team. Faster, more powerful, easier to install and still receiving updates, that's what you want to use in place of BCML.  
+You may have heard about BCML, the previous mod manager for BotW, UKMM is it successor by the same dev team. It's faster, more powerful, easier to install, has better memory management, and is still receiving updates, so you want to use it in place of BCML.  
 First, download the latest version from [Github](https://github.com/GingerAvalanche/ukmm/releases/latest), which is as of now `0.16.0`. If you're on Windows select the .zip (portable) or .msi (installer) etc.  
 Once you've launched UKMM you will be met with the main window where you can manage and install mods, but first you need to head to the `Settings` tab to configure the tool.
 
@@ -112,7 +112,7 @@ Download the latest release of Second Wind from our [Github](https://github.com/
 After a few seconds, Second Wind will appear in the mod list. If you're planning to use other mods with Second Wind, make sure to keep it at the lowest priority (0), you can drag and drop mods in the mod list to reorder them.  
 Once you have installed all your mod(s), click the `Apply` button at the bottom right, and if you have disabled `Auto-Deploy` click the `Deploy` button too.
 
-## Launching the game with mods
+## Launching the game with mods:
 
 If you use Cemu, launch it, `right-click on BotW > Edit Graphics Pack` and make sure that under the `Mods` category you have a Graphics Pack named `UKMM` and that it is enabled. If it doesn't appear you have done something wrong, scroll up a bit and follow the guide again. If it appears congratulations, you can now launch the game and enjoy the mod!
 
