@@ -146,7 +146,7 @@ Now, copy the `BreathOfTheWild_UKMM` folder (you can find it at your `Output Dir
 </details>
 
 You can now eject your SD card and put it back in your console. Boot the console and head to the `Homebrew Launcher`, you should see a new homebrew called `Wii U Plugin Loader`, launch it.  
-// screenshot of the Wii U Plugin Loader in the Homebrew Launcher, I need someone with a Wii U on that one
+// screenshot of the Wii U Plugin Loader in the Homebrew Launcher, I need someone with a Wii U and a capture card on that one
 
 Once you have launched it, you should see a row named `Sdcafiine`, press A on the toggle next to it to enable it and make sure to press + to apply the changes. Note that you will have to re-enable sdcafiine everytime you turn off the console.  
 // screenshot of the Wii U Plugin Loader, same as above
