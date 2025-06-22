@@ -18,23 +18,39 @@ To mod your console we recommend [this guide](https://web.archive.org/web/202401
 Now that you have modded your console with Tiramisu you will have to dump your copy of The Legend of Zelda: Breath of the Wild and transfer it to your PC (yes, even if you want to play mods directly on console). Note that the full dump is about 15GB, make sure to have at least 20GB free on both your SD card and PC. Dumping the game doesn't require any extra software/homebrew and you will be able to use this dump to play on emulator if you wish.  
 Again, if you already have dumped your game using the Dumpling method (if that doesn't ring any bell in your mind you might want to take a look at the following instructions, the game needs to be in a specific format) you can skip to the next section.
 
-First, make sure to disable auto power off and similar power saving features in your console's settings, the dumping process will take about 1 to 2 hours. Also make sure to insert your game disc if necessary and to install the necessary updates and DLCs. When launching BotW it should say version 1.5.0 and DLC 3.0 at the bottom right of the title screen.  
+First, make sure to disable auto power off and similar power saving features in your console's settings, the dumping process will take about 1 to 2 hours. Also make sure to insert your game disc if necessary and to install the necessary updates and DLCs. When launching BotW it should say `ver. 1.5.0` and `DLC ver. 3.0` at the bottom right of the title screen.  
 // insert screenshot of the title screen highlighting those numbers. Can be taken in Cemu, Nebroc's duty probably
 
 Once this is done turn on your Wii U, head to the internet browser and type in this adress (you might want to bookmark it for future usage): https://dumplingapp.com/  
-Click the "Launch Dumpling" button and wait a few seconds. If everything went right you should be on Dumpling's main menu. If it's not the case after a minute or two, power off your console by holding the power button and try again.  
+Click the `Launch Dumpling` button and wait a few seconds. If everything went right you should be on Dumpling's main menu. If it's not the case after a minute or two, power off your console by holding the power button and try again.  
 // insert screenshot of dumpling's main menu, probably from the internet: https://www.youtube.com/watch?v=HHfzU-f2O4k
 
-Now that you're here you want to select "Dump a game disc" or "Dump digital games" according to how you have the game and then BotW (or any other game you'd like to dump).  
-After a few seconds you will be asked if you want to dump the update and DLC files, press A to select YES.  
+Now that you're here you want to select `Dump a game disc` or `Dump digital games` according to how you have the game and then BotW (or any other game you'd like to dump).  
+After a few seconds you will be asked if you want to dump the update and DLC files, press A to select `YES`.  
 // insert screenshot
 
 Finally, you will be offered to change a few options, note that the default ones are what you want most of the time.  
-Make sure that the Dump Destination is set to "SD - Unnamed / your sd card name" and to do the initial scan for required empty space. You can get the save from the account you want, and I suggest to leave "Merge Saves To Default Cemu User" to Yes.  
-Once you're good with these settings use the D-pad to move the cursor to [Confirm] and press A. Now all you have to do is wait for a while for the dump to complete.  
+Make sure that the `Dump Destination` is set to `SD - Unnamed / your sd card name` and to do the `initial scan for required empty space`. You can get the save from the account you want, and I suggest to leave `Merge Saves To Default Cemu User` to `Yes`.  
+Once you're good with these settings use the D-pad to move the cursor to `[Confirm]` and press A. Now all you have to do is wait for a while for the dump to complete.  
 // insert screenshots
 
-Once the dump is complete, press [OK] and exit Dumpling. You can now safely power off the console, take the SD card out and put it in your PC. You should now have a folder name "Dumpling" at the root of your SD card, containing 3 sub-folders: "Games", "Updates" and "DLCs". Make sure that they all contain a non-empty folder called "Breath of the Wild". If this is the case, congratulations you have successfully dumped your game! You can now copy the "Dumpling" folder somewhere on your PC that you will remember (e.g C:/Games/WiiU).
+Once the dump is complete, press `[OK]` and exit Dumpling. You can now safely power off the console, take the SD card out and put it in your PC. You should now have a folder name `Dumpling` at the root of your SD card, containing 3 sub-folders: `Games`, `Updates` and `DLCs`. Make sure that they all contain a non-empty folder called `Breath of the Wild`. If this is the case, congratulations you have successfully dumped your game! You can now copy the `Dumpling` folder somewhere on your PC that you will remember (e.g `C:/Games/WiiU`).
+
+<details>
+<summary>Click here to see the final layout of the dump</summary>
+<br>
+
+     💾 SD:/
+     ├─ 📂 Dumpling/
+     │  ├─ 📂 Games/
+     │  │  ├─ 📂 Breath of the Wild/
+     │  ├─ 📂 Updates/
+     │  │  ├─ 📂 Breath of the Wild/
+     │  ├─ 📂 DLCs/
+     │  │  ├─ 📂 Breath of the Wild/
+
+
+</details>
 
 ## Optional: Installing Cemu
 
@@ -46,8 +62,8 @@ If you follow this guide you should avoid those common mistakes but I will still
 ## Setting up UKMM
 
 You may have heard about BCML, the precedent mod manager for BotW, UKMM is it successor by the same dev team. Faster, more powerful, easier to install and still receiving updates, that's what you want to use in place of BCML.  
-First, download the latest version from [Github](https://github.com/GingerAvalanche/ukmm/releases/latest), which is as of now 0.16.0. If you're on Windows select the .zip (portable) or .msi (installer) etc.  
-Once you've launched UKMM you will be met with the main window where you can manage and install mods, but first you need to head to the "Settings" tab to configure the tool.
+First, download the latest version from [Github](https://github.com/GingerAvalanche/ukmm/releases/latest), which is as of now `0.16.0`. If you're on Windows select the .zip (portable) or .msi (installer) etc.  
+Once you've launched UKMM you will be met with the main window where you can manage and install mods, but first you need to head to the `Settings` tab to configure the tool.
 
 ![image](https://github.com/user-attachments/assets/3b8286ad-1313-4a5c-8c9e-8ba52e952af2)
 Tip: if you ever close a tab / element by accident simply click on "Window" and then "Reset" in the top bar.
