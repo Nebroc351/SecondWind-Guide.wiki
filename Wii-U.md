@@ -6,7 +6,7 @@
 
 ## Optional - Modding your console:
 
-First things first, if you want to play mods directly on hardware, **you will need an hacked console**. Note that modding your console will not restrict any of it usage, and will in fact open new ones with mods, fan-hosted servers for online games like Pretendo etc. If you want to play on emulator you can dump the game without an hacked console.  
+First things first, if you want to play mods directly on hardware, you will need an hacked console. Note that modding your console will not restrict any of it usage, and will in fact open new ones with mods, fan-hosted servers for online games like Pretendo etc. If you want to play on emulator you can dump the game without an hacked console.  
 If your Wii U is already modded with Tiramisu feel free to head straight to the next section and continue with the guide.
 
 We're aware that Aroma has been around for a while, but it implementation of Sdcafiine, the plugin to load mods on console, seems broken, with loading times up to 3.5x longer than on Tiramisu and random crashes, with no indication that the dev team is working on a fix, that's why as of today we still recommend Tiramisu.
