@@ -66,7 +66,7 @@ Once the dump is complete, press `[OK]` and exit Dumpling. You can now safely po
 If you want to play on your pc, Cemu is the emulator you want. You should follow [this guide](https://cemu.cfw.guide/installing-cemu.html) that covers everything from downloading Cemu to optimizing the emulator and BotW. I highly suggest to NOT follow a Youtube tutorial because I couldn't find any that didn't have any error and wasn't outdated.  
 If you follow this guide you should avoid those common mistakes but I will still leave them here, just in case:
 - Make sure to NOT use Cemu 2.0, those builds were experimental and each had their unique bugs / issues. Use 1.26.2f or 2.1+ ;
-- In BotW's graphics pack under the Mods section make sure to ENABLE Extended Memory and **DISABLE Draw Distance**.
+- In BotW's graphic packs under the Mods section make sure to ENABLE Extended Memory and **DISABLE Draw Distance**.
 
 ## Setting up UKMM:
 
@@ -97,8 +97,8 @@ For example, if you have put the `Dumpling` folder from your SD card at `C:/Game
 
 Next step: Deployment! for the `Deploy Method` set it to `Copy` if you play on console and `Symlink` (or `Hard Links`) if you play on Cemu. For the `Deploy Layout` select `With Named Folder`. You can leave `Auto Deploy` and `Deploy rules.txt` ON. Finally for the `Output Folder` it depends if you're on Cemu or console.  
 For Cemu:
-- On 1.26.2f: `C:/Path/to/Cemu/graphicsPacks`, `Path/to/Cemu` referring the path to the folder containing your `Cemu.exe`, the `graphicsPack` folder will be next of the executable.
-- On 2.1+: `C:/Users/YourUsername/AppData/Roaming/Cemu/graphicsPacks`, since Cemu 2.1 the emulator looks for mods in the AppData instead of next to the executable.
+- On 1.26.2f: `C:/Path/to/Cemu/graphicPacks`, `Path/to/Cemu` referring the path to the folder containing your `Cemu.exe`, the `graphicPack` folder will be next of the executable.
+- On 2.1+: `C:/Users/YourUsername/AppData/Roaming/Cemu/graphicPacks`, since Cemu 2.1 the emulator looks for mods in the AppData instead of next to the executable.
 
 For console I recommend to set it to an easily accessible directory so that you can copy the generated modpack to your SD card easily, like `C:/ModPack`. UKMM will generate a folder named `BreathOfTheWild_UKMM` in there, that's what you will want to move to the SD card later.
 
@@ -114,7 +114,7 @@ Once you have installed all your mod(s), click the `Apply` button at the bottom 
 
 ## Launching the game with mods:
 
-If you use Cemu, launch it, `right-click on BotW > Edit Graphics Pack` and make sure that under the `Mods` category you have a Graphics Pack named `UKMM` and that it is enabled. If it doesn't appear you have done something wrong, scroll up a bit and follow the guide again. If it appears congratulations, you can now launch the game and enjoy the mod!
+If you use Cemu, launch it, `right-click on BotW > Edit Graphic Packs` and make sure that under the `Mods` category you have a Graphic Packs named `UKMM` and that it is enabled. If it doesn't appear you have done something wrong, scroll up a bit and follow the guide again. If it appears congratulations, you can now launch the game and enjoy the mod!
 
 For console users you will need extra software to actually load the mods in game, but no worries you're almost done!
 - The latest nightly release of the [Wii U Plugin Loader](https://github.com/Maschell/WiiUPluginLoader/releases) ;
