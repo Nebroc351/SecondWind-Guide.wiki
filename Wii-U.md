@@ -91,6 +91,53 @@ For Cemu:
 - On 1.26.2f: `C:/Path/to/Cemu/graphicsPacks`, `Path/to/Cemu` referring the path to the folder containing your `Cemu.exe`, the `graphicsPack` folder will be next of the executable.
 - On 2.1+: `C:/Users/YourUsername/AppData/Roaming/Cemu/graphicsPacks`, since Cemu 2.1 the emulator looks for mods in the AppData instead of next to the executable.
 
-For console I recommend to set it to an easily accessible directory so that you can copy the generated modpack to your SD card easily, like `C:/ModPack`.
+For console I recommend to set it to an easily accessible directory so that you can copy the generated modpack to your SD card easily, like `C:/ModPack`. UKMM will generate a folder named `BreathOfTheWild_UKMM` in there, that's what you will want to move to the SD card later.
 
 </details>
+
+Congratulations, your UKMM should be properly configured now! Make sure to hit the `Save` button at the bottom right of the Settings tab, you can go back to the `Mods` tab for the rest of the guide.
+
+## Installing Second Wind
+
+Download the latest release of Second Wind from our [Github](https://github.com/CEObrainz/Second-Wind/releases/latest), make sure to get the .zip that says `UKMM` in the file name and do NOT extract it. To install it you can simply drag and drop the zip in UKMM's window, or click on `File > Open mod...` in the top bar and navigate to the zip.  
+After a few seconds, Second Wind will appear in the mod list. If you're planning to use other mods with Second Wind, make sure to keep it at the lowest priority (0), you can drag and drop mods in the mod list to reorder them.  
+Once you have installed all your mod(s), click the `Apply` button at the bottom right, and if you have disabled `Auto-Deploy` click the `Deploy` button too.
+
+## Launching the game with mods
+
+If you use Cemu, launch it, `right-click on BotW > Edit Graphics Pack` and make sure that under the `Mods` category you have a Graphics Pack named `UKMM` and that it is enabled. If it doesn't appear you have done something wrong, scroll up a bit and follow the guide again. If it appears congratulations, you can now launch the game and enjoy the mod!
+
+For console users you will need extra software to actually load the mods in game, but no worries you're almost done!
+- The latest nightly release of the [Wii U Plugin Loader](https://github.com/Maschell/WiiUPluginLoader/releases) ;
+- The latest nightly release of [WUPS Sdcafiine](https://github.com/Maschell/SDCafiine/releases/tag/SDCafiine-WUPS-v1.4-nightly-67aa461).
+
+To install them simply extract the 2 archives and move the `wiiu` folders to the root of the SD card (merge the folders if asked).  
+
+While the SD card is in the PC we're going to move the modpack we created with UKMM to the SD card. To do so, head to the root of the SD card and create a folder named `sdcafiine` (double i aren't a typo!), and inside of the `sdcafiine` folder a sub-folder that is the title ID of BotW for your region.  
+The title IDs are the following: 
+- For European copies of the game: `00050000101C9500`
+- For American copies of the game: `00050000101C9400`
+- For Japanese copies of the game: `00050000101C9300`
+
+Now, copy the `BreathOfTheWild_UKMM` folder (you can find it at your `Output Directory` you have defined earlier in UKMM settings) inside of the folder you just created. You should now have a folder called `aoc` and another one named `content` at `SD:/sdcafiine/Your_Botw_Title_ID/BreathOfTheWild_UKMM`. Those folders should have a lot of subfolders that contain subfolders and files: this is the mod.
+
+<details>
+<summary>Click here to see the final layout of the mod on the SD card</summary>
+<br>
+
+     💾 SD:/
+     ├─ 📂 sdcafiine/
+     │  ├─ 📂 00050000101C9500 or 00050000101C9400 or 00050000101C9300/
+     │  │  ├─ 📂 BreathOfTheWild_UKMM/
+     │  │  │  ├─ 📂 aoc/
+     │  │  │  ├─ 📂 content/
+
+</details>
+
+You can now eject your SD card and put it back in your console. Boot the console and head to the `Homebrew Launcher`, you should see a new homebrew called `Wii U Plugin Loader`, launch it.
+// Screenshot of the Wii U Plugin Loader in the Homebrew Launcher, I need someone with a Wii U on that one
+
+Once you have launched it, you should see a row named `Sdcafiine`, press A on the toggle next to it to enable it and make sure to press + to apply the changes. Note that you will have to re-enable sdcafiine everything you turn off the console.  
+Now you can launch BotW, if prompted select the `BreathOfTheWild_UKMM` mod. You will see a black screen and eventually lines of pixels changing colors, this is normal, just wait a few seconds and the game will launch, with mods :D 
+
+To confirm that the mod works simply look at the game logo, it should say `Second Wind`, and if you have enabled the `Shrine Overhaul` all shrines will have a unique brand-new layout. Have fun!
