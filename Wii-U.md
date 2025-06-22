@@ -4,9 +4,9 @@
 - A device (ideally a computer) capable of reading/writing on an SD card running Windows, Linux or MacOS with at least 20GB of free space
 - An SD card with at least 20GB of free space
 
-## Modding your console:
+## Optional - Modding your console:
 
-First things first, regardless if you want to play mods directly on hardware or emulator, **you will need an hacked console**. Note that modding your console will not restrict any of it usage, and will in fact open new ones with mods, fan-hosted servers for online games like Pretendo etc.  
+First things first, if you want to play mods directly on hardware, **you will need an hacked console**. Note that modding your console will not restrict any of it usage, and will in fact open new ones with mods, fan-hosted servers for online games like Pretendo etc. If you want to play on emulator you can dump the game without an hacked console.  
 If your Wii U is already modded with Tiramisu feel free to head straight to the next section and continue with the guide.
 
 We're aware that Aroma has been around for a while, but it implementation of Sdcafiine, the plugin to load mods on console, seems broken, with loading times up to 3.5x longer than on Tiramisu and random crashes, with no indication that the dev team is working on a fix, that's why as of today we still recommend Tiramisu.
@@ -15,7 +15,7 @@ To mod your console we recommend [this guide](https://web.archive.org/web/202401
 
 ## Dumping the game:
 
-Now that you have modded your console with Tiramisu you will have to dump your copy of The Legend of Zelda: Breath of the Wild and transfer it to your PC (yes, even if you want to play mods directly on console). Note that the full dump is about 15GB, make sure to have at least 20GB free on both your SD card and PC. Dumping the game doesn't require any extra software/homebrew and you will be able to use this dump to play on emulator if you wish.  
+In order to install Second Wind and eventually play on emulator you will have to dump your copy of The Legend of Zelda: Breath of the Wild and transfer it to your PC (yes, even if you want to play mods directly on console). Note that the full dump is about 15GB, make sure to have at least 20GB free on both your SD card and PC. Dumping the game doesn't require any extra software/homebrew and you will be able to use this dump to play on emulator if you wish.  
 Again, if you already have dumped your game using the Dumpling method (if that doesn't ring any bell in your mind you might want to take a look at the following instructions, the game needs to be in a specific format) you can skip to the next section.
 
 First, make sure to disable auto power off and similar power saving features in your console's settings, the dumping process will take about 1 to 2 hours. Also make sure to insert your game disc if necessary and to install the necessary updates and DLCs. When launching BotW it should say `ver. 1.5.0` and `DLC ver. 3.0` at the bottom right of the title screen.  
@@ -61,14 +61,14 @@ Once the dump is complete, press `[OK]` and exit Dumpling. You can now safely po
 
 </details>
 
-## Optional: Installing Cemu
+## Optional - Installing Cemu:
 
 If you want to play on your pc, Cemu is the emulator you want. You should follow [this guide](https://cemu.cfw.guide/installing-cemu.html) that covers everything from downloading Cemu to optimizing the emulator and BotW. I highly suggest to NOT follow a Youtube tutorial because I couldn't find any that didn't have any error and wasn't outdated.  
 If you follow this guide you should avoid those common mistakes but I will still leave them here, just in case:
 - Make sure to NOT use Cemu 2.0, those builds were experimental and each had their unique bugs / issues. Use 1.26.2f or 2.1+ ;
 - In BotW's graphics pack under the Mods section make sure to ENABLE Extended Memory and **DISABLE Draw Distance**.
 
-## Setting up UKMM
+## Setting up UKMM:
 
 You may have heard about BCML, the precedent mod manager for BotW, UKMM is it successor by the same dev team. Faster, more powerful, easier to install and still receiving updates, that's what you want to use in place of BCML.  
 First, download the latest version from [Github](https://github.com/GingerAvalanche/ukmm/releases/latest), which is as of now `0.16.0`. If you're on Windows select the .zip (portable) or .msi (installer) etc.  
@@ -106,7 +106,7 @@ For console I recommend to set it to an easily accessible directory so that you 
 
 Congratulations, your UKMM should be properly configured now! Make sure to hit the `Save` button at the bottom right of the Settings tab, you can go back to the `Mods` tab for the rest of the guide.
 
-## Installing Second Wind
+## Installing Second Wind:
 
 Download the latest release of Second Wind from our [Github](https://github.com/CEObrainz/Second-Wind/releases/latest), make sure to get the .zip that says `UKMM` in the file name and do NOT extract it. To install it you can simply drag and drop the zip in UKMM's window, or click on `File > Open mod...` in the top bar and navigate to the zip.  
 After a few seconds, Second Wind will appear in the mod list. If you're planning to use other mods with Second Wind, make sure to keep it at the lowest priority (0), you can drag and drop mods in the mod list to reorder them.  
