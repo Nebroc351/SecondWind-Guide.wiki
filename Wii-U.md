@@ -36,4 +36,32 @@ Once you're good with these settings use the D-pad to move the cursor to [Confir
 
 Once the dump is complete, press [OK] and exit Dumpling. You can now safely power off the console, take the SD card out and put it in your PC. You should now have a folder name "Dumpling" at the root of your SD card, containing 3 sub-folders: "Games", "Updates" and "DLCs". Make sure that they all contain a non-empty folder called "Breath of the Wild". If this is the case, congratulations you have successfully dumped your game! You can now copy the "Dumpling" folder somewhere on your PC that you will remember (e.g C:/Games/WiiU).
 
+## Optional: Installing Cemu
+
+If you want to play on your pc, Cemu is the emulator you want. You should follow [this guide](https://cemu.cfw.guide/installing-cemu.html) that covers everything from downloading Cemu to optimizing the emulator and BotW. I highly suggest to NOT follow a Youtube tutorial because I couldn't find any that didn't have any error and wasn't outdated.  
+If you follow this guide you should avoid those common mistakes but I will still leave them here, just in case:
+- Make sure to NOT use Cemu 2.0, those builds were experimental and each had their unique bugs / issues. Use 1.26.2f or 2.1+ ;
+- In BotW's graphics pack under the Mods section make sure to ENABLE Extended Memory and **DISABLE Draw Distance**.
+
 ## Setting up UKMM
+
+You may have heard about BCML, the precedent mod manager for BotW, UKMM is it successor by the same dev team. Faster, more powerful, easier to install and still receiving updates, that's what you want to use in place of BCML.  
+First, download the latest version from [Github](https://github.com/GingerAvalanche/ukmm/releases/latest), which is as of now 0.16.0. If you're on Windows select the .zip (portable) or .msi (installer) etc.  
+Once you've launched UKMM you will be met with the main window where you can manage and install mods, but first you need to head to the "Settings" tab to configure the tool.
+
+![image](https://github.com/user-attachments/assets/3b8286ad-1313-4a5c-8c9e-8ba52e952af2)
+Tip: if you ever close a tab / element by accident simply click on "Window" and then "Reset" in the top bar.
+
+Once you're on the Settings page, if you've used BCML in the past you can click on "Migrate from BCML" and UKMM will do the work for you. If it's not the case or if it failed you have 2 options.  
+First, expand the "Wii U Config" category. Once this is done you should see an "Import Cemu Settings button", if you've set up Cemu and the game works click it, navigate to the folder containing your Cemu.exe and press OK. Once again, UKMM will do the work for you.
+
+If the 2 options above didn't work or if you're on console then you will have to fill in your settings manually, but no worries, it's not that hard! Start by heading to the "Wii U Config" category again.  
+Once you're there the first step is to setup your game language. It is composed of 4 letters following this format: XXyy. "XX" represents your game region, it can either be EU for Europe, US for America or JP for Japan, and "yy" is the language you will play the game in, "en" stands for english, "fr" for french etc. Here are some examples for you:  
+- If you are from Europe and play the game in English, you want to set the Game Language to EUen ;
+- If you have an American copy of the game and play in French set it to USfr.
+
+Once this is done, you must fill in your paths to your Game Dump that you have made earlier. Make sure that the "Dump Type" is set to "Unpacked" (should be by default). The "Base Folder" should point to the "content" folder in your Base Game dump, the "Update Folder" to the "content" folder in your Update dump and the "DLC Folder" (Warning: this one has a catch) must point to the "0010" folder located inside of the "content" folder of your DLCs dump. You can navigate to the indicated folder using the Browse button, or type in the paths manually.  
+For example, if you have put the Dumpling folder from your SD card at "C:/Games/WiiU" the paths will be:
+- Base Folder: C:/Games/WiiU/Dumpling/**Games**/Breath of the Wild/content
+- Update Folder: C:/Games/WiiU/Dumpling/**Updates**/Breath of the Wild/content
+- DLC Folder: C:/Games/WiiU/Dumpling/**DLCs**/Breath of the Wild/content/**0010**
