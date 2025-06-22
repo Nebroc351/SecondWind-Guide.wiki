@@ -1,7 +1,7 @@
 ## Prerequisites: 
 - A Wii U console
 - A physical or digital copy of The Legend of Zelda: Breath of the Wild v1.5.0 and it DLCs (required for most mods including Second Wind)
-- A device (ideally a computer) capable of reading/writing an SD card running Windows, Linux or MacOS with at least 20GB of free space
+- A device (ideally a computer) capable of reading/writing on an SD card running Windows, Linux or MacOS with at least 20GB of free space
 - An SD card with at least 20GB of free space
 
 ## Modding your console:
@@ -52,8 +52,12 @@ Once you've launched UKMM you will be met with the main window where you can man
 ![image](https://github.com/user-attachments/assets/3b8286ad-1313-4a5c-8c9e-8ba52e952af2)
 Tip: if you ever close a tab / element by accident simply click on "Window" and then "Reset" in the top bar.
 
-Once you're on the Settings page, if you've used BCML in the past you can click on "Migrate from BCML" and UKMM will do the work for you. If it's not the case or if it failed you have 2 options.  
+Once you're on the Settings page, if you've used BCML in the past you can click on "Migrate from BCML" and UKMM will do the work for you. If it's not the case or if it failed you have another automatic option left.  
 First, expand the "Wii U Config" category. Once this is done you should see an "Import Cemu Settings button", if you've set up Cemu and the game works click it, navigate to the folder containing your Cemu.exe and press OK. Once again, UKMM will do the work for you.
+
+<details>
+<summary>Click here if you're on console or the above methods didn't work to manually configure UKMM</summary>
+<br>
 
 If the 2 options above didn't work or if you're on console then you will have to fill in your settings manually, but no worries, it's not that hard! Start by heading to the "Wii U Config" category again.  
 Once you're there the first step is to setup your game language. It is composed of 4 letters following this format: XXyy. "XX" represents your game region, it can either be EU for Europe, US for America or JP for Japan, and "yy" is the language you will play the game in, "en" stands for english, "fr" for french etc. Here are some examples for you:  
@@ -65,3 +69,12 @@ For example, if you have put the Dumpling folder from your SD card at "C:/Games/
 - Base Folder: C:/Games/WiiU/Dumpling/**Games**/Breath of the Wild/content
 - Update Folder: C:/Games/WiiU/Dumpling/**Updates**/Breath of the Wild/content
 - DLC Folder: C:/Games/WiiU/Dumpling/**DLCs**/Breath of the Wild/content/**0010**
+
+Next step: Deployment! for the "Deploy Method" set it to "Copy" if you play on console and "Symlink" (or "Hard Links") if you play on Cemu. For the "Deploy Layout" select "With Named Folder". You can leave "Auto Deploy" and "Deploy rules.txt" ON. Finally for the "Output Folder" it depends if you're on Cemu or console.  
+For Cemu:
+- On 1.26.2f: C:/Path/to/Cemu/graphicsPacks, "Path/to/Cemu" referring the path to the folder containing your Cemu.exe, the "graphicsPack" folder will be next of the executable.
+- On 2.1+: C:/Users/YourUsername/AppData/Roaming/Cemu/graphicsPacks, since Cemu 2.1 the emulator looks for mods in the AppData instead of next of the executable.
+
+For console I recommend to set it to an easily accessible directory so that you can copy the generated modpack to your SD card easily, like "C:/ModPack".
+
+</details>
