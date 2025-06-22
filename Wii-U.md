@@ -70,7 +70,7 @@ If you follow this guide you should avoid those common mistakes but I will still
 
 ## Setting up UKMM:
 
-You may have heard about BCML, the precedent mod manager for BotW, UKMM is it successor by the same dev team. Faster, more powerful, easier to install and still receiving updates, that's what you want to use in place of BCML.  
+You may have heard about BCML, the previous mod manager for BotW, UKMM is it successor by the same dev team. Faster, more powerful, easier to install and still receiving updates, that's what you want to use in place of BCML.  
 First, download the latest version from [Github](https://github.com/GingerAvalanche/ukmm/releases/latest), which is as of now `0.16.0`. If you're on Windows select the .zip (portable) or .msi (installer) etc.  
 Once you've launched UKMM you will be met with the main window where you can manage and install mods, but first you need to head to the `Settings` tab to configure the tool.
 
