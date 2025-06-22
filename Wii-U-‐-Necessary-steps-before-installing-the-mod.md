@@ -27,6 +27,6 @@ Click the "Launch Dumpling" button and wait a few seconds. If everything went ri
 
 Now that you're here you want to select "Dump a game disc" or "Dump digital games" according to how you have the game and then BotW (or any other game you'd like to dump).
 After a few seconds you will be asked if you want to dump the update and DLC files, press A to select YES.
-// insert screenshot
+insert screenshot
 
 Finally, 
