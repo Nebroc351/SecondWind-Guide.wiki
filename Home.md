@@ -4,5 +4,5 @@ This guide can also be used to install other mods for BotW, but note that we're 
 If you have any remaining question after reading through this guide or that you notice issues with it (e.g dead links), feel free to [join our Discord server](https://discord.gg/VU4z9AF) and ping me there (@Nebroc351).
 
 Head to the corresponding guide for your platform from here:
-- Wii U
+- [Wii U](https://github.com/Nebroc351/SecondWind-Guide/wiki/Wii-U-%E2%80%90-Modding-your-console-with-Tiramisu)
 - Switch
