@@ -22,7 +22,7 @@ First, make sure to disable auto power off and similar power saving features in 
 
 <img width="960" alt="Capture d'écran 2025-06-22 214719" src="https://github.com/user-attachments/assets/a319fe53-0183-4f47-a918-45e3eeeacaf9" />
 
-Once this is done turn on your Wii U, head to the internet browser and type in this adress (you might want to bookmark it for future usage): https://dumplingapp.com/  
+Once this is done turn on your Wii U, head to the internet browser and type in this address (you might want to bookmark it for future usage): https://dumplingapp.com/  
 Click the `Launch Dumpling` button and wait a few seconds. If everything went right you should be on Dumpling's main menu. If it's not the case after a minute or two, power off your console by holding the power button and try again.  
 
 ![vlcsnap-2025-06-22-21h51m38s441](https://github.com/user-attachments/assets/7dcf906d-cb6f-4c37-98bd-47648dbc2035)
