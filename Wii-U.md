@@ -104,7 +104,7 @@ For console I recommend to set it to an easily accessible directory so that you 
 
 </details>
 
-Congratulations, your UKMM should be properly configured now! Make sure to hit the `Save` button at the bottom right of the Settings tab, you can go back to the `Mods` tab for the rest of the guide.
+Congratulations, your UKMM should be properly configured now! Make sure to hit the `Save` button at the bottom right of the `Settings` tab, you can go back to the `Mods` tab for the rest of the guide.
 
 ## Installing Second Wind:
 
