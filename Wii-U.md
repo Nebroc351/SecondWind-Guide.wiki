@@ -97,7 +97,7 @@ For example, if you have put the `Dumpling` folder from your SD card at `C:/Game
 
 Next step: Deployment! For the `Deploy Method` set it to `Copy` if you play on console and `Symlink` (or `Hard Links`) if you play on Cemu. For the `Deploy Layout` select `With Named Folder`. You can leave `Auto Deploy` and `Deploy rules.txt` ON. Finally for the `Output Folder` it depends if you're on Cemu or console.  
 For Cemu:
-- On 1.26.2f: `C:/Path/to/Cemu/graphicPacks`, `Path/to/Cemu` referring the path to the folder containing your `Cemu.exe`, the `graphicPack` folder will be next of the executable.
+- On 1.26.2f: `C:/Path/to/Cemu/graphicPacks`, `Path/to/Cemu` referring the path to the folder containing your `Cemu.exe`, the `graphicPacks` folder will be next of the executable.
 - On 2.1+: `C:/Users/YourUsername/AppData/Roaming/Cemu/graphicPacks`, since Cemu 2.1 the emulator looks for mods in the AppData instead of next to the executable.
 
 For console I recommend to set it to an easily accessible directory so that you can copy the generated modpack to your SD card easily, like `C:/ModPack`. UKMM will generate a folder named `BreathOfTheWild_UKMM` in there, that's what you will want to move to the SD card later.
