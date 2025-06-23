@@ -63,7 +63,7 @@ Once the dump is complete, press `[OK]` and exit Dumpling. You can now safely po
 
 ## Optional - Installing Cemu:
 
-If you want to play on your pc, Cemu is the emulator you want. You should follow [this guide](https://cemu.cfw.guide/installing-cemu.html) that covers everything from downloading Cemu to optimizing the emulator and BotW. I highly suggest to NOT follow a Youtube tutorial because I couldn't find any that didn't have any error and wasn't outdated.  
+If you want to play on your PC, Cemu is the emulator you want. You should follow [this guide](https://cemu.cfw.guide/installing-cemu.html) that covers everything from downloading Cemu to optimizing the emulator and BotW. I highly suggest to NOT follow a Youtube tutorial because I couldn't find any that didn't have any error and wasn't outdated.  
 If you follow this guide you should avoid those common mistakes but I will still leave them here, just in case:
 - Make sure to NOT use Cemu 2.0, those builds were experimental and each had their unique bugs / issues. Use 1.26.2f or 2.1+ ;
 - In BotW's graphic packs under the Mods section make sure to ENABLE Extended Memory and **DISABLE Draw Distance**.
