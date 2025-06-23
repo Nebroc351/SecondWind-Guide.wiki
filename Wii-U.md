@@ -95,7 +95,7 @@ For example, if you have put the `Dumpling` folder from your SD card at `C:/Game
 - Update Folder: `C:/Games/WiiU/Dumpling/Updates/Breath of the Wild/content`
 - DLC Folder: `C:/Games/WiiU/Dumpling/DLCs/Breath of the Wild/content/0010`
 
-Next step: Deployment! for the `Deploy Method` set it to `Copy` if you play on console and `Symlink` (or `Hard Links`) if you play on Cemu. For the `Deploy Layout` select `With Named Folder`. You can leave `Auto Deploy` and `Deploy rules.txt` ON. Finally for the `Output Folder` it depends if you're on Cemu or console.  
+Next step: Deployment! For the `Deploy Method` set it to `Copy` if you play on console and `Symlink` (or `Hard Links`) if you play on Cemu. For the `Deploy Layout` select `With Named Folder`. You can leave `Auto Deploy` and `Deploy rules.txt` ON. Finally for the `Output Folder` it depends if you're on Cemu or console.  
 For Cemu:
 - On 1.26.2f: `C:/Path/to/Cemu/graphicPacks`, `Path/to/Cemu` referring the path to the folder containing your `Cemu.exe`, the `graphicPack` folder will be next of the executable.
 - On 2.1+: `C:/Users/YourUsername/AppData/Roaming/Cemu/graphicPacks`, since Cemu 2.1 the emulator looks for mods in the AppData instead of next to the executable.
