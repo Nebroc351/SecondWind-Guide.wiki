@@ -15,7 +15,7 @@ To mod your console we recommend [this guide](https://web.archive.org/web/202401
 
 ## Dumping the game:
 
-In order to install Second Wind and eventually play on emulator you will have to dump your copy of The Legend of Zelda: Breath of the Wild and transfer it to your PC (yes, even if you want to play mods directly on console). Note that the full dump is about 15GB, make sure to have at least 20GB free on both your SD card and PC. Dumping the game doesn't require any extra software/homebrew and you will be able to use this dump to play on emulator if you wish.  
+In order to install Second Wind and eventually play on emulator you will have to dump your copy of The Legend of Zelda: Breath of the Wild and transfer it to your PC (yes, even if you want to play mods directly on console). Note that the full dump is about 15GB, so make sure to have at least 20GB free on both your SD card and PC. Dumping the game doesn't require any extra software/homebrew and you will be able to use this dump to play on emulator if you wish.  
 Again, if you already have dumped your game using the Dumpling method (if that doesn't ring any bell in your mind you might want to take a look at the following instructions, the game needs to be in a specific format) you can skip to the next section.
 
 First, make sure to disable auto power off and similar power saving features in your console's settings, the dumping process will take about 1 to 2 hours. Also make sure to insert your game disc if necessary and to install the necessary updates and DLCs. When launching BotW it should say `ver. 1.5.0` and `DLC ver. 3.0` at the bottom right of the title screen.  
