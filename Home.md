@@ -5,4 +5,4 @@ If you have any remaining question after reading through this guide or that you 
 
 Head to the corresponding guide for your platform from here:
 - [Wii U](https://github.com/Nebroc351/SecondWind-Guide/wiki/Wii-U)
-- Switch
+- [Switch](https://github.com/Nebroc351/SecondWind-Guide/wiki/Switch)
