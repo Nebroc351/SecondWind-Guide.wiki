@@ -17,7 +17,7 @@ In order to install Second Wind and eventually play on emulator you will have to
 The first step is to make sure that you're using game version `1.6.0` (note: `1.8.0` and above were recently released by Nintendo to increase compatibility with the Switch 2 alongside bug fixes. The changes seem to be pretty substantial and mods do not work on those versions as of now) and that DLCs are correctly installed. If it's the case when launching BotW it should say `ver. 1.5.0` and `DLC ver. 3.0` at the bottom right of the title screen.
 There are 2 ways to dump the game, both being detailed on [this page](https://dardel.codeberg.page/nxdumpguide/).  
 If you want to play on console I would recommend to use the `Dumping RomFS (Modders)` method, but if you want to play on emulator you can follow `Dumping to PC (Emulator users)` and extract the RomFS (required for installing the mod) from the ROM using the emulator.
-<img width="3838" height="2158" alt="image" src="https://github.com/user-attachments/assets/3ca2a0e2-4db2-458a-a6fc-b7e12c29ba2f" />
+<img width="3838" alt="image" src="https://github.com/user-attachments/assets/3ca2a0e2-4db2-458a-a6fc-b7e12c29ba2f" />
 
 
 ## Optional - Installing Ryubing 
