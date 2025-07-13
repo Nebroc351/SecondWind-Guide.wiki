@@ -1,7 +1,7 @@
 ## Prerequisites: 
-- A Nintendo Switch console
+- A Nintendo Switch 1 console
 - A physical or digital copy of The Legend of Zelda: Breath of the Wild v1.6.0 and it DLCs (required for most mods including Second Wind)
-- A 64-bit computer capable of reading/writing on a micro SD card running Windows or Linux with at least 20GB of free space
+- A 64-bit computer capable of reading/writing on a micro SD card running Windows (ideally) or Linux with at least 20GB of free space
 - A micro SD card with at least 20GB of free space
 
 ## Modding your console:
@@ -32,15 +32,56 @@ If you want to play at higher resolution and framerate we recommend the [NX-Opti
 
 In order to dump your game first make sure that the game, update and DLCs are properly setup in the emulator, if that's the case when you launch the game it should say `ver. 1.6.0` and `DLC ver. 3.0` at the bottom right of the title screen just like when you dumped it.  
 First, to dump the Game and Update right click on BotW on Ryu's main menu, head to `Extract Data > RomFS`, you will be prompted to select a folder to dump the RomFS into, I suggest to use `C:/Games/Switch/Breath of The Wild/Game+Update/romfs` (select the `romfs` folder), after a few seconds (or minutes) the operation will complete.  
-// image 1
+
+![Ryu-1](https://github.com/user-attachments/assets/df150629-d036-4aef-9fef-8234731bd9a4)
 
 Now to dump the DLC you will have to follow the same operation: right click on BotW, `Extract Data > DLC RomFS`.  
-// image 2
+
+![Ryu-2](https://github.com/user-attachments/assets/bede96f8-90af-4bb7-afc7-f525ef059ccb)
 
 This time you will get asked DLC you want to dump, you only need the first one `01007EF00011F001`, select it and press `Continue`, you will be asked what folder you want to dump to, do NOT dump to the folder with your Game+Update romfs and instead create a new `romfs` folder, I suggest to use `C:/Games/Switch/Breath of The Wild/DLC/romfs`.  
-// image 3
+
+![Ryu-3](https://github.com/user-attachments/assets/23de6f28-42e6-4cf9-9a3f-8dab7be8789a)
 
 ## Setting up BCML
 
+We are aware that UKMM has been around for quite a while now, but due to issues on both the mod and ukmm's side the Switch build doesn't currently work with it. This guide will be updated if the situation evolves.
+
 First, bcml has 2 requirements, the first one being [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe) that you can download by clicking on this direct link. To install it simply run the exe and wait for the setup to complete.  
-The second requirement for bcml is [Python 3.8.10](https://www.python.org/downloads/release/python-3810/), if you are a Windows user you can download the Installer by clicking [here](https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe).
+The second requirement for bcml is [Python 3.8.10](https://www.python.org/downloads/release/python-3810/), if you are a Windows user you can download the Installer by clicking [here](https://www.python.org/ftp/python/3.8.10/python-3.8.10-amd64.exe). When launching the installer, before clicking the `Install Now` button make sure to tick `Add Python 3.8 to PATH` at the bottom of the window.
+
+![python-setup](https://github.com/user-attachments/assets/824256eb-b7c8-4b77-95c3-d030883395c4)
+
+For Linux user please refer to your distribution's documentation.  
+
+Once you have installed `Visual C++ Redistributable` and `Python 3.8.10` you can open a command prompt (to do so use the `Windows+R` shortcut and type in `cmd`) and copy and paste the following command: `pip install bcml==3.10.4`. BCML's latest version is technically `3.10.8`, but it only benefit is to support `Python 3.9` (which we don't need) and has the drawback of not supporting some old mods using the `BNP v2` format (you will get a `Definition` error), for those reasons we recommend to use `3.10.4`, even if `Second Wind` works fine on the latest BCML version.  
+Once the installation is completed simply use the command `bcml` to open it. You can create Desktop and Start Menu shortcuts in the `Settings` tab for convenience.  
+Note: if you get a `SyntaxError` when typing `pip install bcml==3.10.4` you're in the Python console, which is not what we want, refer to the instructions above on how to correctly open the Windows console.
+
+After a few clicks, you will reach the `Settings` Tab, the first thing you want to do is tick `Use Switch Mode` at the bottom right.
+
+![Settings-1](https://github.com/user-attachments/assets/f1001f4d-16cb-4538-8758-0bb28081f628)
+![Settings-2](https://github.com/user-attachments/assets/a1660c22-40f7-4e4c-8814-5efae9fa293d)
+
+For the `Game Folders` category:  
+You can safely ignore the `Cemu Directory` and `Update Directory` on the left as those are for the Wii U version of the game.  
+On the right, the `Base+Update Directory` must point to the `romfs` folder containing your Base+Update dump, if you have used the directories suggested earlier in this guide set it to `C:/Games/Switch/Breath of The Wild/Game+Update/romfs`. Same story for the `DLC Directory`, set it to the `romfs` folder containing your DLC dump, when using the directories suggested earlier set it to `C:/Games/Switch/Breath of The Wild/DLC/romfs`.  
+If the directories are properly setup there should be a green outline around them.
+
+For the `Options` category:  
+Click on `Select a language` under `Game language` to see the available options. The first 2 letters are your game region, use EU for European copies of the game, US for American ones and JP for Japanese ones. Then simply find the option with the language you will play the game in, like English, French, Spanish... If a language is correctly selected there will be a green outline around it.  
+Note: If you don't have any option when clicking on `Select a language` your game directories aren't properly setup, refer to the instructions above.  
+Do NOT touch the `BCML Data Directory` unless you know what you're doing.  
+Finally you want to setup your `Merged Export Directory`, aka where BCML will export the mod(s) after processing them. It differs if you want to play on console or emulator:
+- On console you will want to move the ModPack to the SD card so I suggest to set it to an easily accessible directory like `C:/ModPack`.
+- For Ryu set it to `C:/Users/YourUsername/AppData/Roaming/Ryujinx/sdcard/atmosphere/contents`.
+
+Note: If you do not want to set the `Merged Export Directory` to your `C:` drive enable `Disable links for master mod` at the bottom right.  
+
+If all your settings are correct they should all have a green outline. Here is an example of what a finished setup looks like:  
+
+// image Charlie
+
+Once your settings are correct you can click on the `Save` button at the bottom right to save your settings and go to BCML's main page.
+
+## Installing Second Wind
