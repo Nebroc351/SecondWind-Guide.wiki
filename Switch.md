@@ -23,9 +23,9 @@ If you want to play on console I would recommend to use the `Dumping RomFS (Modd
 
 Note: instructions to extract RomFS from your ROM are included at the end of the next section since you first need to set up the emulator.
 
-Once you have dumped your game and DLC in romfs format I suggest to put them in a folder you can easily access, like `C:/Games/Switch/Breath of The Wild/Game+Update/romfs` and `C:/Games/Switch/Breath of The Wild/DLC/romfs`.
+Once you have dumped your game and DLC in romfs format I suggest to put them in a folder you can easily access, like `C:/Games/Switch/Breath of The Wild/Game+Update/romfs` and `C:/Games/Switch/Breath of The Wild/DLC/romfs`. You can safely delete your dump from the micro SD card after you have transferred it to your PC.
 
-## Optional - Installing Ryubing  
+## Optional - Installing Ryubing:
 
 Ryubing, a Nintendo Switch 1 emulator, is a continuation project to the now discontinued Ryujinx. You can find a guide to set up the emulator including download links on [this page](https://git.ryujinx.app/ryubing/ryujinx/-/wikis/Setup-&-Configuration-Guide).  
 If you want to play at higher resolution and framerate we recommend the [NX-Optimizer](https://www.nxoptimizer.com/games/breath-of-the-wild/) by MaxLastBreath, which you can also use on console if you want to.  
@@ -43,7 +43,7 @@ This time you will get asked DLC you want to dump, you only need the first one `
 
 ![Ryu-3](https://github.com/user-attachments/assets/23de6f28-42e6-4cf9-9a3f-8dab7be8789a)
 
-## Setting up BCML
+## Setting up BCML:
 
 We are aware that UKMM has been around for quite a while now, but due to issues on both the mod and ukmm's side the Switch build doesn't currently work with it. This guide will be updated if the situation evolves.
 
@@ -84,4 +84,33 @@ If all your settings are correct they should all have a green outline. Here is a
 
 Once your settings are correct you can click on the `Save` button at the bottom right to save your settings and go to BCML's main page.
 
-## Installing Second Wind
+## Installing Second Wind:
+
+Download the latest release of Second Wind from our [Github](https://github.com/Nitr4m12/Second-Wind-Switch/releases/latest), make sure to get the `.bnp` and do NOT extract it. To install it you can simply double click on the file for it to open in BCML, drag and drop it in BCML's main window or use the `+` at the bottom right of BCML's `Mods` tab and navigate to the `.bnp`.  
+After a few seconds, Second Wind will appear in the mod list. If you're planning to use other mods with Second Wind, make sure to keep it at the lowest priority (100), you can drag and drop mods in the mod list to reorder them after clicking `Show Sort Handles` at the bottom left (2nd button from the left), it shortcut is `Ctrl+S`.
+
+## Launching the game with mods:
+
+If you use Ryubing, launch it, `right-click on BotW > Manage Mods` and make sure that you have a mod named `01007EF00011E000` and that it is enabled. If it doesn't appear you have done something wrong, scroll up a bit and follow the guide again. If it appears congratulations, you can now launch the game and enjoy the mod!  
+Note: the second folder `01007EF00011F001` may not appear in the Mod Manager due to it being modifications for the DLC part of the game, if the `01007EF00011E000` mod appears and `01007EF00011F001` is located next to it in the file explorer you can safely launch the game.
+
+For console users you will have to move the mods to the micro SD card, but no worries you do not need extra software to load them.  
+Start by heading to the folder you have set your `Merged Export Directory` to in BCML, earlier I have suggested to use `C:/ModPack`. You should see 2 folders named `01007EF00011E000` and `01007EF00011F001`, both containing a `romfs` folder. Simply move the `01007EF00011E000` and `01007EF00011F001` folders to `SD:/atmosphere/contents` (create the folders if necessary). You can now launch BotW and it will launch with mods from now on. If you want to play in vanilla you can delete the 2 folders you have moved to your SD card or hold the `L` button while launching BotW.
+
+<details>
+<summary>Click here to see the final layout of the mod on the micro SD card</summary>
+<br>
+
+     💾 SD:/
+     ├─ 📂 atmosphere/
+     │  ├─ 📂 contents/
+     │  │  ├─ 📂 01007EF00011E000/
+     │  │  │  ├─ 📂 romfs/
+     │  │  │  │  ├─ 📜 ...
+     │  │  ├─ 📂 01007EF00011F001/
+     │  │  │  ├─ 📂 romfs/
+     │  │  │  │  ├─ 📜 ...
+
+</details>
+
+To confirm that the mod works simply look at the game logo, it should say `Second Wind`, and if you have enabled the `Shrine Overhaul` all shrines will have a unique brand-new layout. Have fun!
